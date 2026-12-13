@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the article below."
+title: "CoughPrint: reference pipeline for COVID-19 screening from cough and breath sounds"
+type: software
+license: MIT
+version: 1.0.0
+date-released: 2026-12-13
+repository-code: "https://github.com/aarush-insilico/CoughPrint"
+authors:
+  - {family-names: Mallick, given-names: Devanshi, affiliation: "Thapar Institute of Engineering & Technology"}
+  - {family-names: Aggarwal, given-names: Aarush, affiliation: "Thapar Institute of Engineering & Technology"}
+  - {family-names: Ng, given-names: Eddie Yin-Kwee, affiliation: "Nanyang Technological University"}
+  - {family-names: Arora, given-names: Vinay, affiliation: "Thapar Institute of Engineering & Technology"}
+preferred-citation:
+  type: article
+  title: "Listening for COVID: Noninvasive Detection From Cough and Breath Sounds"
+  journal: "IEEE Pulse"
+  year: 2025
+  doi: "10.1109/MPULS.2025.3618438"
+  authors:
+    - {family-names: Mallick, given-names: Devanshi}
+    - {family-names: Aggarwal, given-names: Aarush}
+    - {family-names: Ng, given-names: Eddie Yin-Kwee}
+    - {family-names: Arora, given-names: Vinay}

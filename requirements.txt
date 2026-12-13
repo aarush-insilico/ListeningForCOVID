@@ -1,0 +1,13 @@
+numpy
+scipy>=1.10
+pandas
+librosa>=0.10
+soundfile
+PyWavelets
+scikit-learn
+scikit-image
+imbalanced-learn
+xgboost
+matplotlib
+torch>=2.1
+tqdm
