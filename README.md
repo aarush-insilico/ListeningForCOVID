@@ -1,6 +1,6 @@
 <div align="center">
 
-# CoughPrint
+# ListeningForCOVID
 
 ### Listening for COVID: a reference pipeline for noninvasive screening from cough and breath sounds
 
@@ -10,7 +10,7 @@
 [![PyTorch](https://img.shields.io/badge/DL-PyTorch-EE4C2C?logo=pytorch&logoColor=white)](https://pytorch.org/)
 [![IEEE Pulse](https://img.shields.io/badge/IEEE%20Pulse-10.1109%2FMPULS.2025.3618438-00629B)](https://doi.org/10.1109/MPULS.2025.3618438)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
-[![CI](https://github.com/aarush-insilico/CoughPrint/actions/workflows/ci.yml/badge.svg)](.github/workflows/ci.yml)
+[![CI](https://github.com/aarush-insilico/ListeningForCOVID/actions/workflows/ci.yml/badge.svg)](.github/workflows/ci.yml)
 
 8 time-frequency images &nbsp;|&nbsp; 6 hand-crafted feature domains + deep features &nbsp;|&nbsp; 6 classical classifiers + a mel-spectrogram CNN
 
@@ -76,8 +76,8 @@ The traditional ML models the article lists (logistic regression, KNN, SVM, rand
 ## Quick start
 
 ```bash
-git clone https://github.com/aarush-insilico/CoughPrint.git
-cd CoughPrint
+git clone https://github.com/aarush-insilico/ListeningForCOVID.git
+cd ListeningForCOVID
 pip install -r requirements.txt
 ```
 
@@ -113,7 +113,7 @@ The article argues for models tuned to specific populations, integration with te
 ## Repository layout
 
 ```
-CoughPrint/
+ListeningForCOVID/
 ├── coughprint/
 │   ├── audio.py            loading, energy-based cough segmentation, quality report
 │   ├── representations.py  the eight Fig. 4 images

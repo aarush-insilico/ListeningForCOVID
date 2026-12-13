@@ -1,11 +1,11 @@
 cff-version: 1.2.0
 message: "If you use this code, please cite the article below."
-title: "CoughPrint: reference pipeline for COVID-19 screening from cough and breath sounds"
+title: "ListeningForCOVID: reference pipeline for COVID-19 screening from cough and breath sounds"
 type: software
 license: MIT
 version: 1.0.0
 date-released: 2026-12-13
-repository-code: "https://github.com/aarush-insilico/CoughPrint"
+repository-code: "https://github.com/aarush-insilico/ListeningForCOVID"
 authors:
   - {family-names: Mallick, given-names: Devanshi, affiliation: "Thapar Institute of Engineering & Technology"}
   - {family-names: Aggarwal, given-names: Aarush, affiliation: "Thapar Institute of Engineering & Technology"}
